@@ -1,0 +1,19 @@
+color: 
+  palette:
+    blue: "#2271B3"
+    white: "#fff"
+    red: "#C04657"
+  primary: blue
+  
+typography:
+  fonts:
+    - family: Geist
+      source: google
+    - family: Geist Mono
+      source: google
+
+  headings:
+    color: blue
+    weight: 600
+  link:
+    color: red

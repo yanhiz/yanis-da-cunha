@@ -1,0 +1,178 @@
+---
+format: html
+body-classes: "publications"
+---
+
+# [Liste des travaux]{.content-visible when-profile=french}[List of works]{.content-visible when-profile=english}
+
+
+```{r}
+months <- c(
+  "January"="janvier",
+  "February"="février",
+  "March"="mars",
+  "April"="avril",
+  "May"="mai",
+  "June"="juin",
+  "July"="juillet",
+  "August"="août",
+  "September"="septembre",
+  "October"="octobre",
+  "November"="novembre",
+  "December"="décembre"
+)
+
+date <- function(month,day) {
+  if (Sys.getenv("QUARTO_PROFILE")=='french'){
+    d <- paste0(day," ",months[month])
+  }
+  if (Sys.getenv("QUARTO_PROFILE")=='english'){
+    d <- paste0(month," ",day)
+  }
+  d
+}
+
+online <- '[online]{.content-visible when-profile=english}[en ligne]{.content-visible when-profile=french}'
+```
+
+::: {.panel-tabset}
+
+## Articles
+
+### [Articles de revue]{.content-visible when-profile=french}[Journal articles]{.content-visible when-profile=english}
+
+Gibson, E., & **Da Cunha, Y.** (2026). Syntactic Complexity Phenomena Are More Directly Explained by Theories Without Transformations. A Reply to Fujita (2026). Cognitive Science, 50(12), e70284. [https://doi.org/10.1111/cogs.70284](https://doi.org/10.1111/cogs.70284)
+
+**Da Cunha, Y.**, & Heidinger, S. (2026). Animacy restrictions without animacy features: The case of strong pronouns in French and Spanish. Glossa: A Journal of General Linguistics, 11(1). [https://doi.org/10.16995/glossa.23551](https://doi.org/10.16995/glossa.23551)
+
+**Da Cunha, Y.**, & Heidinger, S. (2026). Competition effects on animacy restrictions: French and Spanish PPs as a case. Romanische Forschungen.
+
+
+**Da Cunha, Y.**, & Gibson, E. (2025). Syntactic complexity phenomena are better explained without empty elements mediating long-distance dependencies. Cognitive Science, 49(e70088). [https://doi.org/doi.org/10.1111/cogs.70088](https://doi.org/doi.org/10.1111/cogs.70088)
+
+
+Ferreira, A., & **Da Cunha, Y.** (2024). Étude statistique sur corpus de l’alternance que/Ø en français parlé: Quel est l’effet de la proximité communicationnelle? Discours. Revue de Linguistique, Psycholinguistique et Informatique. A Journal of Linguistics, Psycholinguistics and Computational Linguistics, 34. [https://journals.openedition.org/discours/13127](https://journals.openedition.org/discours/13127)
+
+
+**Da Cunha, Y.**, & Abeillé, A. (2022). L’alternance actif/passif en français parlé: Un modèle statistique. Langue Francaise, 216(4), 63–80. [https://doi.org/10.3917/lf.216.0063](https://doi.org/10.3917/lf.216.0063)
+
+
+**Da Cunha, Y.**, & Abeillé, A. (2020). L’alternance actif/passif en français: Une étude statistique sur corpus écrit. Discours. Revue de Linguistique, Psycholinguistique et Informatique. A Journal of Linguistics, Psycholinguistics and Computational Linguistics, 27. [https://doi.org/10.4000/discours.10956](https://doi.org/10.4000/discours.10956)
+
+
+
+
+
+### [Articles de colloque]{.content-visible when-profile=french}[Proceeding articles]{.content-visible when-profile=english}
+
+**Da Cunha, Y.**, & Heidinger, S. (2025). A competition puzzle: Strong, null and demonstrative pronouns in French PPs. Proceedings of the Conference Referential Expressions in Discourse (RED) 2025.
+
+
+**Da Cunha, Y.**, & Abeillé, A. (2022). Objectifying Women? A Syntactic Bias in French and English Corpora. Proceedings of the First Workshop on Language Technology and Resources for a Fair, Inclusive, and Safe Society within the 13th Language Resources and Evaluation Conference, 8–16.
+
+**Da Cunha, Y.**, Chorai, I., & Abeillé, A. (2022). Disentangling word order and function assignment preferences in Modern Greek. Proceedings of 13th International Conference of Experimental Linguistics (Exling), 49–52. [https://exlingsociety.com/wp-content/uploads/2023/04/ExLing-2022-Paris-proceedings.pdf#page=57](https://exlingsociety.com/wp-content/uploads/2023/04/ExLing-2022-Paris-proceedings.pdf#page=57)
+
+
+
+
+## [Présentations]{.content-visible when-profile=french}[Talks]{.content-visible when-profile=english}
+
+
+### [Conférences]{.content-visible when-profile=french}[Conferences]{.content-visible when-profile=english}
+
+
+**Da Cunha, Y.**, Hutchison, S., & Gibson, E. (2026, `r date("December","10")`). *Meaning constraints on wh-extraction: Evidence from exclamative clauses*. Exclamation: Form(s) and Function(s), Paris.
+
+Heidinger, S., **Da Cunha, Y.**, & Martínez-García, C. (2026, `r date("October","15")`). *Definiteness and specificity restrictions on implicit arguments across domains and languages*. Silent Arguments: pro-drop and argument ellipsis in theory, acquisition and diachrony, Konstanz.
+
+
+Heidinger, S., **Da Cunha, Y.**, & Martínez-García, C. (2026, `r date("October","1")`). *Definiteness Restrictions on Implicit Arguments Across Domains and Languages*. SinFonija, Graz.
+
+Heidinger, S., **Da Cunha, Y.**, & Martínez-García, C. (2026, `r date("September","28")`). *Definiteness Restrictions on Implicit Arguments Across Domains and Languages*. ImpArg - Syntax and Semantics of Implicit Arguments, Graz.
+
+**Da Cunha, Y.** (2026, `r date("April","23")`). *Gender prominence across text genres: A corpus study on English, French, and Spanish*. International Conference on Prominence in Language, Cologne.
+
+Antonyuk, S., **Da Cunha, Y.**, & Shevchenko, D. (2026, `r date("May","1")`). *One order, different objects: On the derivations and interpretations of SOV in East Slavic*. Formal Approaches to Slavic Linguistics 35, University of California.
+
+Antonyuk, S., **Da Cunha, Y.**, & Shevchenko, D. (2026, `r date("January","11")`). *On microvariation in SOV order(s) within East Slavic: A comparative corpus study*. LSA Annual Meeting 2026, New Orleans.
+
+
+Lesage, S., & **Da Cunha, Y.** (2025, `r date("December","5")`). *Son et son propre en corpus: Contraintes syntaxiques et sémantiques*. La possession et ses expressions, Valenciennes.
+
+Heidinger, S., & **Da Cunha, Y.** (2025, `r date("December","3")`). *Animacy restrictions without animacy features: Strong pronouns in French*. Going Romance, [Venice]{.content-visible when-profile=english}[Venise]{.content-visible when-profile=french}.
+
+**Da Cunha, Y.**, Duigan, L., & Abeillé, A. (2023, `r date("June","29")`). *The French pronoun *iel *on Twitter: A gendered use of a non-gendered form?*. LSRL 2023, Paris.
+
+Heidinger, S., & **Da Cunha, Y.** (2025, `r date("August","26")`). *Argument drop and competition effects: An experimental study on French and Spanish PPs*. 58th Annual Meeting of the Societas Linguistica Europaea (SLE), Bordeaux.
+
+**Da Cunha, Y.** (2023, `r date("December","8")`). *Social gender and agreement with gender-fair forms: An LFG account*. Colloque de Sémantique et Syntaxe à Paris (CSSP), Paris.
+
+Kious, E., Abeillé, A., & **Da Cunha, Y.** (2023, `r date("July","9")`). *Gender mismatch in ellipsis: French stripping*. Workshop Experimental and Corpus-based Approaches to Ellipsis (ECBAE5), Amherst.
+
+**Da Cunha, Y.** (2022, `r date("July","12")`). *Spoken-written variation in French active/passive alternation: An OT-LFG approach*. The 27th International Lexical Functional Grammar Conference (LFG22), Groningen.
+
+**Da Cunha, Y.**, & Abeillé, A. (2022, `r date("July","2")`). *Subject or object? A gender bias in function assignment in French*. The 9th Grammar and Corpora Conference (GAC), [Gent]{.content-visible when-profile=english}[Gand]{.content-visible when-profile=french}.
+
+**Da Cunha, Y.**, & Abeillé, A. (2021, `r date("October","20")`). *L’alternance actif/passif en français: Un modèle statistique sur corpus écrits et oraux*. Description de l’oral et méthodes d’analyse en linguistique: perspectives actuelles, Nancy.
+
+**Da Cunha, Y.**, & Abeillé, A. (2021, `r date("August","20")`). *The passive construction in written French: A corpus study*. The 11th International Conference of Construction Grammar (ICCG11), [Antwerp]{.content-visible when-profile=english}[Anvers]{.content-visible when-profile=french}.
+
+
+
+### [Invitations à un séminaire]{.content-visible when-profile=french}[Seminar invitations]{.content-visible when-profile=english}
+
+
+**Da Cunha, Y.**, & Heidinger, S. (2026, `r date("November","30")`). *The prominence proﬁles of French pronouns: Experimental evidence from forced-choice and acceptability*. CCLS Lecture Series, Cologne.
+
+**Da Cunha, Y.**, & Heidinger, S. (2026, `r date("June","23")`). *Animacy restrictions and competition eﬀects in French and Spanish PPs*. Linguistisches Kolloquium der Romanistik (LKR), Cologne, `r online`.
+
+**Da Cunha, Y.**, & Heidinger, S. (2026, `r date("May","26")`). *Restrictions d’animéité et eﬀets de compétition dans le système pronominal du français*. Séminaire "Les proformes et leurs antécédents", Fribourg.
+
+**Da Cunha, Y.**, & Heidinger, S. (2026, `r date("March","12")`). *Quel pronom gagne la compétition? Le cas des pronoms forts, nuls et démonstratifs dans les syntagmes prépositionnels*. Séminaire du laboratoire CLLE, Toulouse.
+
+**Da Cunha, Y.**, & Le Draoulec, A. (2026, `r date("February","19")`). *Troubles dans l’épicène*. Séminaire Genre et Langage, `r online`.
+
+Antonyuk, S., **Da Cunha, Y.**, & Shevchenko, D. (2025, `r date("October","29")`). *Objects in the wild: A quantitative corpus study of object-prominent constructions in East Slavic*. Linguistisches Kolloquium, University of Graz.
+
+**Da Cunha, Y.**, & Heidinger, S. (2025, `r date("February","20")`). *Competition effects on animacy restrictions in French and Spanish PPs*. Linglunch, Paris.
+
+Heidinger, S., & **Da Cunha, Y.** (2025, `r date("January","13")`). *Redundanz, Defizienz und Wettbewerb: Belebtheit und Pronomen im Französischen und Spanisch*. Oberseminar, Institut für Romanistik, Universität Regensburg, `r online`.
+
+**Da Cunha, Y.** (2024, `r date("April","24")`). *Le genre en français: Quelques études quantitatives*. Séminaire sur le genre en français, Fribourg.
+
+**Da Cunha, Y.**, Thuilier, J., & Abeillé, A. (2024, `r date("April","5")`). *A gender bias in syntax: A sentence recall experiment in French*. Séminaire de Linguistique Expérimentale du LLF, Paris.
+
+**Da Cunha, Y.**, & Abeillé, A. (2023, `r date("March","20")`). *A gender bias in syntax: Corpus data from French, Spanish and English*. Ted Lab Meeting, Cambridge, Massachusetts.
+
+Abeillé, A., & **Da Cunha, Y.** (2023, `r date("February","20")`). *La notion de modèle en grammaire d’unification*. Séminaire Épistémologie MoDyCo, Nanterre, `r online`.
+
+**Da Cunha, Y.** (2022, `r date("December","1")`). *L’alternance actif/passif en français parlé et écrit: Une approche multifactorielle*. Séminaire du laboratoire CLLE, Toulouse.
+
+**Da Cunha, Y.**, & Abeillé, A. (2022, `r date("October","13")`). *A gender bias in syntax: Evidence from French and English corpora*. Séminaire LingLunch du LLF, Paris.
+
+
+Lesage, S., & **Da Cunha, Y.** (2020, `r date("November","3")`). *Contraintes sur l’usage du possessif emphatique du français son propre: Une étude de corpus*. Séminaire doctoral SFL-LLF, `r online`.
+
+
+### Posters
+
+
+Levina, E., & **Da Cunha, Y.** (2026, `r date("November","9")`). *Null objects in Romance*. CRC Networking Meeting, Frankfurt.
+
+Schwarzenberger, A., **Da Cunha, Y.**, & Heidinger, S. (2025, `r date("July","1")`). *French Strong Pronouns, Animacy and Competition: Corpus Data on Three Competition Triggers*. Salzburg Redefi Days, Salzburg.
+
+**Da Cunha, Y.**, & Heidinger, S. (2025, `r date("May","29")`). *Competition-driven animacy mismatches in anaphoric relations*. Mismatches in anaphoric relations (`r date("RED","25")`), Graz.
+
+**Da Cunha, Y.**, Abeillé, A., & Thuilier, J. (2024, `r date("September","5")`). *Gender affects ordering, not function choice: A sentence recall experiment in French*. AMLaP 2024, [Édimbourg]{.content-visible when-profile=french}[Edinburgh]{.content-visible when-profile=english}.
+
+**Da Cunha, Y.**, & Gibson, E. (2024, `r date("September","5")`). *Syntactic  complexity  phenomena  are  better  explained without  empty  categories  mediating  long-distance dependencies*. AMLaP 2024, [Édimbourg]{.content-visible when-profile=french}[Edinburgh]{.content-visible when-profile=english}.
+
+**Da Cunha, Y.** (2022, `r date("January","27")`). *Analyzing the passive by-phrase as a complement evidence from French corpus data*. Conference of the Student Organisation of Linguistics in Europe (`r date("ConSOLE","30")`), `r online`.
+
+**Da Cunha, Y.**, & Abeillé, A. (2021, `r date("October","22")`). *The active passive/alternation in French a statistical approach to variation*. New Ways of Analyzing Variation (NWAV49), `r online`.
+
+**Da Cunha, Y.**, & Abeillé, A. (2021, `r date("April","29")`). *The active/passive alternation in French: A statistical approach to corpus data*. Linguistic Symposium on Romance Languages (LRSL51), `r online`.
+
+
+
+:::

@@ -1,0 +1,46 @@
+/*-- scss:defaults --*/
+
+
+
+
+
+/*-- scss:rules --*/
+
+
+.panel-tabset {
+  * {
+    border: none !important;
+  }
+  .nav-tabs {
+    gap: 1em
+  }
+  .nav-link {
+    font-weight: 600;
+    border: 2px solid $brand-blue !important;
+    border-radius: 1em 0em;
+    color: $brand-blue;
+    &:focus {
+      color: $brand-white;
+    }
+  }
+  .nav-link.active {
+    color: $brand-white;
+    background: $brand-blue;
+  }
+}
+
+
+.publications p {
+  padding-left: 1em;
+  text-indent: -1em;
+  @media (max-width: 450px) {
+    padding-left: 0em;
+    text-indent: 0em;
+  }
+}
+
+
+.btn-language {
+  color: $brand-white;
+}
+

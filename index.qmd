@@ -1,0 +1,33 @@
+---
+title: "Nouveau TEST"
+---
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+```{r}
+1 + 1 + 1
+```
+
+# Enfin du contenu
+
+{{< lipsum 1 >}}
+
+[test](publications.qmd)
+
+::: {.grid}
+
+::: {.g-col-4}
+test
+:::
+
+::: {.g-col-4}
+test2
+:::
+
+::: {.g-col-4}
+test3
+:::
+
+:::

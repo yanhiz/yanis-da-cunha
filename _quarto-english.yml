@@ -1,0 +1,18 @@
+project:
+  title: "Yanis da Cunha"
+  output-dir: docs/en
+
+website:
+  navbar:
+    left:
+      - text: "List of works"
+        href: publications.qmd
+    right:
+      - text: <button onclick="window.location = location.href.replace('.io/en/','.io/');" class="btn btn-language">{{< fa language >}} Français</button>
+        href: ../
+  page-footer:
+    right: 
+      - icon: github
+        href: https://github.com/yanhiz/
+
+lang: en
