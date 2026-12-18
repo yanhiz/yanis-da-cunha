@@ -13,7 +13,8 @@ function getDomainFromUrl(url) {
 
 toggle.addEventListener('click',function (e) {
   var domain = getDomainFromUrl(location.href)
-  
+  console.log(domain)
+
   if (toggle.textContent.includes('English')) {
     window.location = location.href.replace(domain,domain+'/en')
   }
