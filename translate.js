@@ -4,9 +4,10 @@ toggle.classList.add("btn");
 toggle.classList.add("btn-language");
 
 function getDomainFromUrl(url) {
-    const regex = /^(?:https?:\/\/)?(?:www\.)?([^\/]+)(\/yanis-da-cunha)?//i;
+    const regex = /^(?:https?:\/\/)?(?:www\.)?([^\/]+)(\/yanis-da-cunha)?/i;
     const match = url.match(regex);
-    return match ? match[1] : null; // Return the domain if found
+    console.log(match)
+    return match ? match[match.length - 2] : null; // Return the domain if found
 }
 
 
