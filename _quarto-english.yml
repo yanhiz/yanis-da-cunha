@@ -7,11 +7,10 @@ website:
     left:
       - text: "List of works"
         href: publications.qmd
-    right:
-      - text: <button onclick="window.location = location.href.replace('.io/en/','.io/');" class="btn btn-language">{{< fa language >}} Français</button>
-        href: ../
-  page-footer:
     right: 
+      - text: Français
+        icon: translate
+    tools:
       - icon: github
         href: https://github.com/yanhiz/
 
