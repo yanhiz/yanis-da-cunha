@@ -7,7 +7,7 @@ function getDomainFromUrl(url) {
     const regex = /^(?:https?:\/\/)?(?:www\.)?([^\/]+)(\/yanis-da-cunha)?/i;
     const match = url.match(regex);
     console.log(match)
-    return match ? match[1] : null; // Return the domain if found
+    return match ? match[0] : null; // Return the domain if found
 }
 
 
