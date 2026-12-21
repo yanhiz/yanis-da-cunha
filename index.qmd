@@ -1,33 +1,60 @@
 ---
-title: "Nouveau TEST"
+pagetitle: "Yanis da Cunha"
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
 ```{r}
-1 + 1 + 1
+
+link <- function(url) {
+  paste0("[ {{< fa arrow-up-right-from-square size=xs >}} ](",url,")")
+}
+
 ```
 
-# Enfin du contenu
+## Yanis da Cunha
 
-{{< lipsum 1 >}}
+::::::: grid
 
-[test](publications.qmd)
+:::: g-col-4
+::: sidebar
 
-::: {.grid}
+![](/img/cv_picture.jpeg){.main-picture}
 
-::: {.g-col-4}
-test
+{{<fa briefcase>}} Postdoctoral researcher
+
+{{<fa map-pin>}} Graz, Austria
+
+
+[ {{<fa users>}} SFB Project "Language between Redundancy and Deficiency"](https://sfb-redefi.at/subprojects/P09.html)
+
+{{<fa at>}} yanis.da-cunha\[at\]uni-graz\[dot\]at
+
+[<i class="ai ai-orcid ai-1x"></i> 0009-0003-3536-3549](https://orcid.org/0009-0003-3536-3549)
+
+[{{<fa brands github>}} Github](https://github.com/yanhiz/)
 :::
+::::
 
-::: {.g-col-4}
-test2
-:::
+:::: g-col-8
+My name is **Yanis da Cunha**.
 
-::: {.g-col-4}
-test3
-:::
+I am currently a **postdoctoral researcher** at the University of Graz `r link("https://www.uni-graz.at/en/")` (Austria), within the SFB Project "Language between Redundancy and Deficiency" `r link("https://sfb-redefi.at/")`. My subproject is entitled "Animacy and the flexibility of pronouns" and deals with the **animacy restrictions of pronouns found in PPs** in French and Spanish (strong pronouns, null pronouns etc.) `r link("https://sfb-redefi.at/subprojects/P09.html")`.
 
+I completed my PhD in linguistics at the Laboratoire de Linguistique Formelle (LLF) at Université Paris Cité (France), under the supervision of Anne Abeillé `r link("https://u-paris.fr/linguistique/annuaire/abeille-anne/")`. My thesis is entitled **"Gender as a prominence feature in syntax"** `r link("https://theses.fr/2024UNIP7185")`.
+
+In 2023, I spent a semester at **TedLab** `r link("https://tedlab.mit.edu/")` in MIT's Brain and Cognitive Sciences department, where I conducted experiments testing theoretical claims found in Mainstream Generative Grammar (empty categories, movement).
+
+My research adopts a quantitative and formal approach to language, relying on **corpus and experimental methods**. Most of my work focussed on **syntactic alternations** (*e.g* active/passive alternation, word order alternations) but my interests also lie in **gender** (*e.g* gender biases, neopronouns) and **long-distance dependency constructions** (*e.g.* exclamative clauses).
+
+::: interests
+- Experimental linguistics
+- Corpus linguistics
+- Formal linguistics
+- Grammar
+- Statistics
+- Syntactic alternations
+- Gender and language
+- Long-distance dependencies
 :::
+::::
+:::::::

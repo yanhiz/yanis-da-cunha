@@ -4,14 +4,16 @@ project:
 
 website:
   navbar:
+    pinned: true
     left:
+      - text: "CV"
+        href: cv.qmd
       - text: "Liste des travaux"
         href: publications.qmd
+      - text: "Enseignement"
+        href: classes.qmd
     right: 
       - text: English
         icon: translate
-    tools:
-      - icon: github
-        href: https://github.com/yanhiz/
         
 lang: fr

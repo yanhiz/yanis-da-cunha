@@ -1,0 +1,304 @@
+---
+title: "Cours"
+body-classes: "classes"
+include-after-body:
+  text: <script type="text/javascript" src="_helpers/accordion.js"></script>
+---
+
+Mes enseignements portent principalement sur la syntaxe formelle. J'ai à cœur de faire acquérir des connaissances méta-théoriques aux étudiantes et étudiants des cours de syntaxe. J'ai enseigné plusieurs cadres théoriques (Minimalisme, HPSG, LFG), tout comme plusieurs approches de la syntaxe (syntaxe formelle, descriptive, typologique).
+
+## Cours semestriels
+
+::::: {.details group="class"}
+### Morphologie et syntaxe du français
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :   
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2026  
+21h  
+CM-TD  
+Licence de français  
+Université de Graz  
+Test
+:::
+::::
+:::::
+
+
+::::: {.details group="class"}
+### Le français oral
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :   
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2023  
+14h  
+L1 Lettres modernes  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+::::: {.details group="class"}
+### New Syntactic Theories
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :   
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2022, 2023  
+28h  
+TD  
+M1/M2 Sciences du langage  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+::::: {.details group="class"}
+### Introduction à la syntaxe
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2022, 2023  
+84h  
+CM & TD  
+M1 Sciences du langage  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+::::: {.details group="class"}
+### Grammaire du français
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2022  
+12h  
+CM-TD  
+L3 Sciences du langage  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+
+::::: {.details group="class"}
+### Théories syntaxiques
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2022  
+14h  
+CM-TD  
+L3 Sciences du langage  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+
+
+::::: {.details group="class"}
+### Introduction à la linguistique
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2021  
+18h  
+TD  
+L1 Lettres modernes  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+::::: {.details group="class"}
+### Syntaxe
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Type :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2021  
+18h  
+TD  
+L3 Sciences du langage  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+
+
+## Cours intensifs
+
+::::: {.details group="class"}
+### Introduction à syntax
+:::: {.grid}
+::: {.g-col-2}
+Années :  
+Durée :  
+Cours intensif :  
+Public :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+2023, 2024  
+12h  
+Lingfest  
+M1     
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+
+
+## Cours invités
+
+
+
+
+
+::::: {.details group="class"}
+### Active/passive alternation in French
+:::: {.grid}
+::: {.g-col-2}
+Date :  
+Durée :  
+Cours :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+3 décembre 2026  
+1h30  
+Statistical modelling and machine-learning methods for corpus linguistics research  
+Université de Cologne  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+
+
+::::: {.details group="class"}
+### Gender biases in language
+:::: {.grid}
+::: {.g-col-2}
+Date :  
+Durée :  
+Cours :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+25 septembre 2026  
+2h  
+Gender & Language  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+::::: {.details group="class"}
+### Hands-on tutorial: Corpus analysis with R
+:::: {.grid}
+::: {.g-col-2}
+Date :  
+Durée :  
+Cours :  
+Université :  
+Contenu :  
+:::
+::: {.g-col-10}
+18 février 2025   
+2h   
+Experimental syntax  
+Université Paris Cité  
+{{< lipsum 1 >}}
+:::
+::::
+:::::
+
+
+

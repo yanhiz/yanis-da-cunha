@@ -1,0 +1,189 @@
+---
+body-classes: "cv"
+---
+
+
+
+[{{< downloadthis pdf/CV-Yanis_da_Cunha.pdf dname="CV-Yanis_da_Cunha.pdf" label="Télécharger le CV" icon="filetype-pdf" type="secondary" >}}]{.column-margin}
+
+## Postes
+
+
+:::: {.grid}
+
+::: {.g-col-1}
+2024-2028
+:::
+::: {.g-col-11}
+**Contrat postdoctoral**, Université de Graz.  
+
+Contrat de 4 ans. 
+
+Projet SFB "Language between Redundancy and Deficiency".  
+
+Sous-projet "Animacy and the flexibility of pronouns".
+
+Missions d'enseignement (1 × 21h).
+:::
+
+::: {.g-col-1}
+2024-2028
+:::
+::: {.g-col-11}
+**Contrat doctoral**, Université Paris Cité. 
+
+Contrat de 3 ans de l’École Doctorale 622.  
+Missions d'enseignement (3 × 64h).
+:::
+
+
+::::
+
+## Diplômes
+
+:::: {.grid}
+::: {.g-col-1}
+2021-2024
+:::
+
+::: {.g-col-11}
+**Doctorat de linguistique**, Université Paris Cité.  
+
+Soutenu par un contrat de l’École Doctorale 622 (3 ans).  
+Thèse : « Le genre comme trait de proéminence en syntaxe », sous la
+direction d’Anne Abeillé, soutenue le 21 octobre 2024.  
+Président du jury :
+
+- Olivier Bonami, PU, Université Paris Cité.
+
+Rapporteurs :
+
+- Greville Corbett, PU émérite, Université de Surrey (Royaume-Uni).
+- Sylvain Kahane, PU, Université Paris Nanterre.
+
+Examinatrices :
+
+- Heather Burnett, DR, Université Paris Cité.
+- Maria Candea, PU, Université Sorbonne Nouvelle.
+- Juliette Thuilier, MCF, Université Toulouse Jean Jaurès.
+
+:::
+
+
+::: {.g-col-1}
+2019-2021
+:::
+::: {.g-col-11}
+**Master de linguistique théorique et experiméntale**, Université Paris Cité.  
+
+Mention très bien.  
+Mémoire : « L’alternance actif/passif en français écrit et oral : études
+quantitatives et formelles », sous la direction d’Anne Abeillé.
+
+:::
+
+::: {.g-col-1}
+2016-2019
+:::
+::: {.g-col-11}
+**Licence de sciences du langage**, Université Sorbonne Nouvelle.    
+ 
+Mention très bien avec les félicitations du jury.  
+Option majeure renforcée.
+
+:::
+
+::::
+
+
+## Formations
+
+:::: {.grid}
+
+::: {.g-col-2}
+1-4 juillet 2025
+:::
+
+::: {.g-col-10}
+**École d’été « Pronouns »**, Université de Salzbourg.  
+
+Organisée par le SFB Redundancy & Deficiency.  
+Cours suivis : *Pronouns, prominence and processing* (Petra Schumacher),
+*The phonology of pronouns* (Heather Newell), *The semantics of pronouns*
+(Shannon Bryant).
+
+:::
+
+::: {.g-col-2}
+2-8 juin 2024
+:::
+
+::: {.g-col-10}
+**École d’été « Experimental Grammar »** 
+
+Organisée par le Laboratoire de Linguistique Formelle.  
+Cours suivis : *Crowdsourcing, Superlinguistics, Language Models, Construction Grammar Distributional Morphology*.
+
+:::
+
+::: {.g-col-2}
+8-9 janvier 2024
+:::
+
+::: {.g-col-10}
+**Formation à l’oculométrie**, Université Paris Cité.   
+
+Organisée par le Labex EFL et dispensée par Céline Pozniak et Saveria
+Colonna.
+:::
+
+::: {.g-col-2}
+10-14 juillet 2023
+:::
+
+::: {.g-col-10}
+**École d’été « Methods in Language Sciences » (MILS)**, Université de Gand.  
+
+Cours suivis : *Eye-tracking, NLP with Python.*
+:::
+
+::: {.g-col-2}
+:::
+
+::: {.g-col-10}
+**Mobilité internationale** au Massachusetts Institute of Technology (MIT).  
+
+Département Brain and Cognitive Sciences. Soutenu par une bourse Labex EFL et une bourse Université Paris Cité.
+Cours suivis : *Laboratory in Psycholinguistics* (Edward Gibson), *Language in the Brain and Mind* (Eve Fedorenko).
+
+
+:::
+
+::: {.g-col-2}
+30 mai - 3 juin 2022
+:::
+
+::: {.g-col-10}
+**École d’été « Annotations »**  
+
+Organisée par le GDR Linguistique Informatique, Formelle et de Terrain (LIFT). 
+
+Cours suivis : *Statistiques inférentielles, Science ouverte, Qualité des annotations, Ingénierie grammaticale avec HPSG, Universal Dependencies*.
+:::
+
+::: {.g-col-2}
+5-8 octobre 2021
+:::
+
+::: {.g-col-10}
+**Formation aux statistiques bayésiennes**, Université Paris Cité.  
+
+Organisée lors de la 7 Rencontre Collaborative Paris-Cologne (PCCM7).
+
+Cours suivi : *Quantifying and interpreting variation in speech : Introduction to Bayesian statistics* (Bodo Winter)
+:::
+
+
+::::
+
+

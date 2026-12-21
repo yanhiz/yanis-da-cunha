@@ -1,9 +1,14 @@
 color: 
   palette:
     blue: "#2271B3"
-    white: "#fff"
+    lightblue: "#93caff45"
     red: "#C04657"
+    white: "#fff"
+    black: "#000"
+    sfb: "#8C1E1F"
+    green: "#b2c046"
   primary: blue
+  secondary: red
   
 typography:
   fonts:

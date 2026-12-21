@@ -7,6 +7,100 @@
 /*-- scss:rules --*/
 
 
+/*-- Homepage --*/
+
+
+.sidebar {
+  position: sticky;
+  float: left;
+  a {
+    text-decoration: none;
+    color: $brand-black;
+  }
+  i {
+    color: $brand-red;
+    padding: 0 0.25em;
+  }
+}
+
+.main-picture {
+  border-radius: 100px;
+  border: 3px solid $brand-red;
+}
+
+.interests ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  li {
+  background: $brand-lightblue;
+  padding: .15em .7em;
+  font-size: 1.05em;
+  }
+}
+
+/*-- Publication page --*/
+
+.publications p {
+  padding-left: 1em;
+  text-indent: -1em;
+  @media (max-width: 450px) {
+    padding-left: 0em;
+    text-indent: 0em;
+  }
+}
+
+/*-- CV page --*/
+
+.cv p, ul {
+  margin-bottom: 0;
+}
+
+.cv .g-col-1, .cv .g-col-2 {
+  font-weight: 600;
+}
+
+
+/*-- Classes page --*/
+
+
+.classes .details {
+  border-radius: 5px;
+  padding: 5px;
+  background: $brand-lightblue;
+  summary {
+  color: $brand-black;
+  font-weight: 600;
+  }
+  .grid {
+    padding: 10px;
+  }
+  .g-col-2 {
+    font-weight: 600;
+  }
+  ::marker {
+    color: $brand-red;
+  }
+}
+
+.classes .details[open] {
+  border: 1px solid $brand-red;
+}
+
+
+/*-- General --*/
+
+
+.navbar-nav {
+  font-weight: 600;
+}
+
+.btn-language {
+  color: $brand-white;
+}
+
+
 .panel-tabset {
   * {
     border: none !important;
@@ -29,19 +123,4 @@
   }
 }
 
-
-.publications p {
-  padding-left: 1em;
-  text-indent: -1em;
-  @media (max-width: 450px) {
-    padding-left: 0em;
-    text-indent: 0em;
-  }
-}
-
-
-.btn-language {
-  color: $brand-white;
-  font-weight: 600;
-}
 

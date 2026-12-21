@@ -1,5 +1,5 @@
 ---
-format: html
+pagetitle: "Publications"
 body-classes: "publications"
 ---
 
@@ -62,16 +62,18 @@ Ferreira, A., & **Da Cunha, Y.** (2024). Étude statistique sur corpus de l’al
 
 
 
-
 ### [Articles de colloque]{.content-visible when-profile=french}[Proceeding articles]{.content-visible when-profile=english}
 
-**Da Cunha, Y.**, & Heidinger, S. (2025). A competition puzzle: Strong, null and demonstrative pronouns in French PPs. Proceedings of the Conference Referential Expressions in Discourse (RED) 2025.
 
 
 **Da Cunha, Y.**, & Abeillé, A. (2022). Objectifying Women? A Syntactic Bias in French and English Corpora. Proceedings of the First Workshop on Language Technology and Resources for a Fair, Inclusive, and Safe Society within the 13th Language Resources and Evaluation Conference, 8–16.
 
-**Da Cunha, Y.**, Chorai, I., & Abeillé, A. (2022). Disentangling word order and function assignment preferences in Modern Greek. Proceedings of 13th International Conference of Experimental Linguistics (Exling), 49–52. [https://exlingsociety.com/wp-content/uploads/2023/04/ExLing-2022-Paris-proceedings.pdf#page=57](https://exlingsociety.com/wp-content/uploads/2023/04/ExLing-2022-Paris-proceedings.pdf#page=57)
+**Da Cunha, Y.**, Chorai, I., & Abeillé, A. (2022). Disentangling word order and function assignment preferences in Modern Greek. Proceedings of 13th International Conference of Experimental Linguistics (Exling), 49–52. [PDF](https://exlingsociety.com/wp-content/uploads/2023/04/ExLing-2022-Paris-proceedings.pdf#page=57)
 
+### [Chapitres de livre]{.content-visible when-profile=french}[Book chapters]{.content-visible when-profile=english}
+
+
+**Da Cunha, Y.**, & Heidinger, S. (2026). *A competition puzzle: Strong, null and demonstrative pronouns in French PPs*. In E. Onea, K. von Heusinger, & S. Melker (Eds.), Mismatches in anaphoric relations (pp. 82–91). Graz University Library Publishing. [https://doi.org/10.25364/978-3-903374-53-9_07](https://doi.org/10.25364/978-3-903374-53-9_07)
 
 
 

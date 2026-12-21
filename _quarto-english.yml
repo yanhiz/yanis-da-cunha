@@ -10,8 +10,5 @@ website:
     right: 
       - text: Français
         icon: translate
-    tools:
-      - icon: github
-        href: https://github.com/yanhiz/
 
 lang: en
