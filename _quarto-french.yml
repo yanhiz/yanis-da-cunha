@@ -4,7 +4,6 @@ project:
 
 website:
   navbar:
-    pinned: true
     left:
       - text: "CV"
         href: cv.qmd
@@ -12,6 +11,10 @@ website:
         href: publications.qmd
       - text: "Enseignement"
         href: classes.qmd
+      - text: "Activités académiques"
+        href: activities.qmd
+      - text: "Vulgarisation"
+        href: communication.qmd
     right: 
       - text: English
         icon: translate

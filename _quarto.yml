@@ -1,5 +1,7 @@
 project:
   type: website
+  preview:
+    port: 4000
 
 profile:
   default: french
@@ -8,8 +10,6 @@ profile:
 
 format:
   html:
-    pagetitle: "Yanis da Cunha"
-    title-prefix: ""
     embed-resources: true
     lightbox: true
     link-external-newwindow: true
@@ -21,8 +21,9 @@ format:
     include-in-header:
       text: |
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    include-after-body: 
-      text: <script type="text/javascript" src="_helpers/translate.js"></script>
+    include-after-body:
+      text: |
+        <script type="text/javascript" src="_helpers/translate.js"></script>
 
 filters:
   - details

@@ -5,8 +5,16 @@ project:
 website:
   navbar:
     left:
+      - text: "CV"
+        href: cv.qmd
       - text: "List of works"
         href: publications.qmd
+      - text: "Teaching"
+        href: classes.qmd
+      - text: "Academic activities"
+        href: activities.qmd
+      - text: "Outreach"
+        href: communication.qmd
     right: 
       - text: Français
         icon: translate

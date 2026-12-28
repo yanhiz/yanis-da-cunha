@@ -4,7 +4,7 @@ class Accordion {
     this.el = el;
     // Store the <summary> element
     this.summary = el.querySelector('summary');
-    // Store the <div class="content"> element
+    // Store the <div class="grid"> element
     this.content = el.querySelector('.grid');
 
     // Store the animation object (so we can cancel it if needed)

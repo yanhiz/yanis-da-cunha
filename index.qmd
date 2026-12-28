@@ -1,25 +1,23 @@
----
-pagetitle: "Yanis da Cunha"
----
 
 
 ```{r}
-
-link <- function(url) {
-  paste0("[ {{< fa arrow-up-right-from-square size=xs >}} ](",url,")")
-}
-
+source('_helpers/functions.R')
 ```
 
-## Yanis da Cunha
 
-::::::: grid
 
-:::: g-col-4
-::: sidebar
+:::::::: {.content-visible when-profile=english}
+::::::: {.grid}
 
+:::::: {.g-col-12 .g-col-lg-5 .g-col-xl-4}
+::::: {.sidebar}
+
+:::: {.grid}
+
+::: {.g-col-4 .g-col-lg-12 .align-content-center}
 ![](/img/cv_picture.jpeg){.main-picture}
-
+:::
+::: {.g-col-8 .g-col-lg-12 .pictos .align-content-center}
 {{<fa briefcase>}} Postdoctoral researcher
 
 {{<fa map-pin>}} Graz, Austria
@@ -32,21 +30,24 @@ link <- function(url) {
 [<i class="ai ai-orcid ai-1x"></i> 0009-0003-3536-3549](https://orcid.org/0009-0003-3536-3549)
 
 [{{<fa brands github>}} Github](https://github.com/yanhiz/)
+
 :::
 ::::
+:::::
+::::::
 
-:::: g-col-8
+:::: {.g-col-12 .g-col-lg-7 .g-col-xl-8}
 My name is **Yanis da Cunha**.
 
-I am currently a **postdoctoral researcher** at the University of Graz `r link("https://www.uni-graz.at/en/")` (Austria), within the SFB Project "Language between Redundancy and Deficiency" `r link("https://sfb-redefi.at/")`. My subproject is entitled "Animacy and the flexibility of pronouns" and deals with the **animacy restrictions of pronouns found in PPs** in French and Spanish (strong pronouns, null pronouns etc.) `r link("https://sfb-redefi.at/subprojects/P09.html")`.
+I am currently a **postdoctoral researcher** at the  `r link("University of Graz","https://www.uni-graz.at/en/")` (Austria), within the `r link('SFB Project "Language between Redundancy and Deficiency"',"https://sfb-redefi.at/")`. My subproject is entitled "Animacy and the flexibility of pronouns" and deals with the **animacy restrictions of pronouns found in prepositional phrases** in French and Spanish (strong pronouns, null pronouns etc.) `r link("","https://sfb-redefi.at/subprojects/P09.html")`.
 
-I completed my PhD in linguistics at the Laboratoire de Linguistique Formelle (LLF) at Université Paris Cité (France), under the supervision of Anne Abeillé `r link("https://u-paris.fr/linguistique/annuaire/abeille-anne/")`. My thesis is entitled **"Gender as a prominence feature in syntax"** `r link("https://theses.fr/2024UNIP7185")`.
+I completed my PhD in linguistics at the Laboratoire de Linguistique Formelle (LLF) at Université Paris Cité (France), under the supervision of `r link("Anne Abeillé","https://u-paris.fr/linguistique/annuaire/abeille-anne/")`. My thesis is entitled **"Gender as a prominence feature in syntax"** `r link("","https://theses.fr/2024UNIP7185")`.
 
-In 2023, I spent a semester at **TedLab** `r link("https://tedlab.mit.edu/")` in MIT's Brain and Cognitive Sciences department, where I conducted experiments testing theoretical claims found in Mainstream Generative Grammar (empty categories, movement).
+In 2023, I spent a semester at `r link("TedLab","https://tedlab.mit.edu/")` in MIT's Brain and Cognitive Sciences department, where I conducted experiments testing theoretical claims found in Mainstream Generative Grammar (empty categories, movement).
 
 My research adopts a quantitative and formal approach to language, relying on **corpus and experimental methods**. Most of my work focussed on **syntactic alternations** (*e.g* active/passive alternation, word order alternations) but my interests also lie in **gender** (*e.g* gender biases, neopronouns) and **long-distance dependency constructions** (*e.g.* exclamative clauses).
 
-::: interests
+::: {.interests}
 - Experimental linguistics
 - Corpus linguistics
 - Formal linguistics
@@ -58,3 +59,62 @@ My research adopts a quantitative and formal approach to language, relying on **
 :::
 ::::
 :::::::
+::::::::
+
+:::::::: {.content-visible when-profile=french}
+::::::: {.grid}
+
+:::::: {.g-col-12 .g-col-lg-5 .g-col-xl-4}
+::::: {.sidebar}
+
+:::: {.grid}
+
+::: {.g-col-4 .g-col-lg-12 .align-content-center}
+![](/img/cv_picture.jpeg){.main-picture}
+:::
+::: {.g-col-8 .g-col-lg-12 .pictos .align-content-center}
+{{<fa briefcase>}} Chercheur postdoc
+
+{{<fa map-pin>}} Graz, Autriche
+
+
+[ {{<fa users>}} Projet SFB "Language between Redundancy and Deficiency"](https://sfb-redefi.at/subprojects/P09.html)
+
+{{<fa at>}} yanis.da-cunha\[at\]uni-graz\[dot\]at
+
+[<i class="ai ai-orcid ai-1x"></i> 0009-0003-3536-3549](https://orcid.org/0009-0003-3536-3549)
+
+[{{<fa brands github>}} Github](https://github.com/yanhiz/)
+
+:::
+::::
+:::::
+::::::
+
+:::: {.g-col-12 .g-col-lg-7 .g-col-xl-8}
+Je suis **Yanis da Cunha**.
+
+Je suis actuellement **chercheur postdoc** à `r link("l'Université de Graz","https://www.uni-graz.at/en/")` en Autriche, au sein du `r link('projet SFB "Language between Redundancy and Deficiency"',"https://sfb-redefi.at/")`. Mon sous-projet s'intitule "l'animéité et la flexibilité des pronoms" et traite des **restrictions d'animéité des pronouns dans les syntagmes prépositionnels** en français et en espagnol (pronoms forts, nuls etc.) `r link("","https://sfb-redefi.at/subprojects/P09.html")`.
+
+J'ai obtenu mon doctorat en linguistique au Laboratoire de Linguistique Formelle (LLF), à l'Université Paris Cité, sous la supervision d'`r link("Anne Abeillé","https://u-paris.fr/linguistique/annuaire/abeille-anne/")`. Ma thèse s'intitule **"Le genre comme trait de proéminence en syntaxe"** `r link("","https://theses.fr/2024UNIP7185")`.
+
+En 2023, j'ai passé un semestre au `r link("TedLab","https://tedlab.mit.edu/")` au département de sciences cognitives et cérébrales du MIT. J'y ai conduit des expériences pour tester des hypothèses formulées par la Grammaire Générative Mainstream (les catégories vides, le mouvement).
+
+Mes recherche adoptent une approche quantitative et formelle du langage, et s'appuient sur les méthodes de la **linguistique de corpus et expérimentale**. La plupart des mes travaux ont porté sur les **alternances syntaxiques** (notamment l'alternance actif/passif) mais j'ai aussi des intérêts pour les questions de **genre** (notamment les biais de genre ou les néopronoms), ou encore les constructions impliquant des **dépendances à distance** (comme les exclamatives).
+
+
+::: {.interests}
+- Linguistique expérimentale
+- Linguistique de corpus
+- Linguistique formelle
+- Grammaire
+- Statistiques
+- Alternances syntaxiques
+- Genre et langage
+- Dépendances à distance
+:::
+::::
+:::::::
+
+
+::::::::

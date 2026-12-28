@@ -1,0 +1,272 @@
+---
+pagetitle: "Activities"
+body-classes: "activities"
+---
+```{r}
+source('_helpers/functions.R')
+```
+
+:::::: {.content-visible when-profile=french}
+
+## Évènements scientifiques
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+Août 2025
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organisateur du `r link("**workshop Empirical Studies on Syntactic Alternations**","https://societaslinguistica.eu/sle2025/list-of-workshops/")`, avec Juliette Thuilier et Pegah Faghiri. Conférence SLE, Bordeaux.
+::::
+:::::
+
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+Mai 2025 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Organisateur du **workshop Online Experiments: a Jatos/JsPsych tutorial**, au sein du SFB Redefi.
+::::
+:::::
+
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+Décembre 2024 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organisateur du **workshop Pronouns in PPs : Orphan Prepositions and Pronoun Types**, en ligne.
+::::
+:::::
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2021-2022
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organisateur du **séminaire doctoral SFL-LLF** entre le laboratoire Structures Formelles du Langage (SFL) et le Laboratoire de Linguistique Formelle (LLF), en ligne.
+::::
+:::::
+
+
+ 
+ 
+
+## Encadrement
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2026
+::::
+:::: {.g-col-12 .g-col-md-10}
+**Co-encadrement du mémoire de master** de Xuaner Hu avec Céline Pozniak.
+
+Mémoire intitulé « L’effet des indices de genre dans l’alternance actif/passif : une étude expérimentale
+en français et en chinois mandarin ».
+::::
+:::::
+
+ 
+
+## Représentation
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2026-2027 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Représentant des postdoctorants et doctorants du SFB Redefi.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2022-2024
+::::
+:::: {.g-col-12 .g-col-md-10}
+Représentant des doctorants au conseil du Laboratoire de Linguistique Formelle.
+::::
+:::::
+
+
+
+## Autres activités
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2027 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Coordinateur du **groupe de lecture et de travail en langues romanes** au sein du SFB Redefi.
+
+
+Montage d’une expérience multilingue parallèle comparant 8 variétés de langues romanes.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2026
+::::
+:::: {.g-col-12 .g-col-md-10}
+Coordinateur du groupe de développement du site internet du `r link("SFB Redefi","https:://sfb-redefi.at")`.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2028 
+::::
+:::: {.g-col-12 .g-col-md-10}
+**Administrateur du serveur** hébergeant les expériences en ligne du SFB Redefi sur `r link("Jatos","https://jatos.uni-graz.at/")`.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2024
+::::
+:::: {.g-col-12 .g-col-md-10}
+Membre du **groupe de travail Bilan Gaz à Effets de Serre** au Laboratoire de Linguistique Formelle.
+::::
+:::::
+
+::::::
+
+
+:::::: {.content-visible when-profile=english}
+
+## Scientific events
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+August 2025
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organizer of the `r link("**workshop Empirical Studies on Syntactic Alternations**","https://societaslinguistica.eu/sle2025/list-of-workshops/")`, with Juliette Thuilier et Pegah Faghiri. SLE Conference, Bordeaux (France).
+::::
+:::::
+
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+May 2025 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Organizer of the **workshop Online Experiments: a Jatos/JsPsych tutorial**, within the SFB Redefi.
+::::
+:::::
+
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+December 2024 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organizer of the **workshop Pronouns in PPs : Orphan Prepositions and Pronoun Types**, online.
+::::
+:::::
+
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2021-2022
+::::
+:::: {.g-col-12 .g-col-md-10}
+Co-organizer of **SFL-LLF PhD seminar** between the lab Structures Formelles du Langage (SFL) et the Laboratoire de Linguistique Formelle (LLF), online.
+::::
+:::::
+
+
+ 
+ 
+
+## Supervision
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2026
+::::
+:::: {.g-col-12 .g-col-md-10}
+**Co-supervision of the master's thesis** of Xuaner Hu, with Céline Pozniak.
+
+Thesis entitled « L’effet des indices de genre dans l’alternance actif/passif : une étude expérimentale en français et en chinois mandarin ». (*The effect of gender cues in the active/passive alternation : an experimental study in French and Mandarin Chinese*)
+::::
+:::::
+
+ 
+
+## Representative
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2026-2027 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Representative for postdoc and PhD employees within the SFB Redefi.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2022-2024
+::::
+:::: {.g-col-12 .g-col-md-10}
+Representative for PhD students at Laboratoire de Linguistique Formelle (LLF).
+::::
+:::::
+
+
+
+## Autres activités
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2027 
+::::
+:::: {.g-col-12 .g-col-md-10}
+Coordinator of the **Romance reading and working group** within the SFB Redefi.
+
+
+Design of a multilingual parallel experiment comparing 8 Romance varieties.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2026
+::::
+:::: {.g-col-12 .g-col-md-10}
+Coordinator of the website development group for the `r link("SFB Redefi","https:://sfb-redefi.at")`.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2025-2028 
+::::
+:::: {.g-col-12 .g-col-md-10}
+**Administrator of the server** hosting online experiments for the SFB Redefi using `r link("Jatos","https://jatos.uni-graz.at/")`.
+::::
+:::::
+
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-2}
+2024
+::::
+:::: {.g-col-12 .g-col-md-10}
+Member of the **Greenhous Gas Working group** within the Laboratoire de Linguistique Formelle (LLF).
+::::
+:::::
+
+::::::
+
+
+
+ 
+

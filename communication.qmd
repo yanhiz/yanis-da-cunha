@@ -1,0 +1,158 @@
+---
+pagetitle: "Communication"
+body-classes: "communication"
+---
+```{r}
+source('_helpers/functions.R')
+```
+
+
+
+# `r translate("Vulgarisation","Outreach")`
+
+:::::: {.grid}
+
+::::: {.g-col-4 .align-content-center}
+![Entre elle et lui. Éditions de L’Aube.](/img/entre_elle_et_lui.webp){width=95%}
+:::::
+::::: {.g-col-8}
+
+:::: {.content-visible when-profile=french}
+**Mars 2025**
+
+Co-auteur pour l’ouvrage `r link("«&nbsp;Entre elle et lui : Variations sur les asymétries de genre en français&nbsp;»","https://editionsdelaube.fr/catalogue_de_livres/entre-elle-et-lui/")`, dirigé par
+Anne Le Draoulec and Marie-Paule Péry-Woodley (Éditions de L’Aube).
+
+Chapitres :
+
+- Le Coup de la sentinelle
+- La Femme-objet
+::::
+
+:::: {.content-visible when-profile=english}
+**Mars 2025**
+
+Coauthor for the book `r link("«&nbsp;Entre elle et lui : Variations sur les asymétries de genre en français&nbsp;»","https://editionsdelaube.fr/catalogue_de_livres/entre-elle-et-lui/")` (Between she and he: Variations about gender asymmetries in French), edited by
+Anne Le Draoulec and Marie-Paule Péry-Woodley (Éditions de L’Aube).
+
+Chapters :
+
+- Le Coup de la sentinelle
+- La Femme-objet
+::::
+
+
+:::::
+
+::::::
+
+
+
+::::: {.grid}
+:::: {.g-col-6}
+
+::: {.content-visible when-profile=french}
+**Juin 2024**
+
+
+Participation au documentaire `r link("«&nbsp;Biographie de la langue française&nbsp;»","https://www.tv5mondeplus.com/fr/documentaires/culture/biographie-de-la-langue-francaise")` réalisé par Julien Guéraud, diffusé
+sur TV5 Monde.
+:::
+
+::: {.content-visible when-profile=english}
+**June 2024**
+
+Participation to the documentary `r link("«&nbsp;Biographie de la langue française&nbsp;»","https://www.tv5mondeplus.com/fr/documentaires/culture/biographie-de-la-langue-francaise")` (Biography of French language), directed by Julien Guéraud, broadcast on TV5 Monde.
+:::
+
+::::
+:::: {.g-col-6 .align-content-center}
+![Académie française](/img/biographie_francais.webp)
+::::
+:::::
+
+
+
+
+
+
+
+::::: {.grid}
+:::: {.g-col-4 .align-content-center}
+![Entre deux IDs. Assmaa El Baba.](/img/entre_deux_id.webp){width=90%}
+::::
+:::: {.g-col-8}
+
+::: {.content-visible when-profile=french}
+
+**Février 2024**
+
+Participation au podcast `r link("«&nbsp;Entre deux IDs&nbsp;»","https://podcasts.apple.com/fr/podcast/entre-deux-id/id1583669980")` réalisé par Assmaa El Baba. Épisode "La sociolinguistique".
+:::
+
+::: {.content-visible when-profile=english}
+
+**February 2024**
+
+Participation to the podcast `r link("«&nbsp;Entre deux IDs&nbsp;»","https://podcasts.apple.com/fr/podcast/entre-deux-id/id1583669980")` (Between two IDs), by Assmaa El Baba. Episode "La sociolinguistique" (Sociolinguistics).
+
+:::
+::::
+:::::
+
+
+::::: {.grid}
+:::: {.g-col-8}
+
+::: {.content-visible when-profile=french}
+**Novembre 2023**
+
+Participation au podcast `r link("«&nbsp;Vox - La linguistique sous toutes ses formes&nbsp;»"," 
+https://open.spotify.com/show/4iKAf8q8LYj4WbrcyfdaJs")` réalisé par Maxime Hebert,
+produit par le Labex EFL. Épisode "Les biais de genre".
+:::
+
+::: {.content-visible when-profile=english}
+
+**November 2023**
+
+Participation to the podcast `r link("«&nbsp;Vox - La linguistique sous toutes ses formes&nbsp;»"," 
+https://open.spotify.com/show/4iKAf8q8LYj4WbrcyfdaJs")` (Linguistics in all its forms), made by Maxime Hebert,
+produced by Labex EFL. Episode "Les biais de genre" (Gender biases).
+:::
+::::
+:::: {.g-col-4 .align-content-center}
+![Vox. Labex EFL.](/img/vox.jpeg){width=90%}
+::::
+:::::
+
+
+
+::::: {.grid}
+:::: {.g-col-6 .align-content-center}
+![Fête de la science. Université Paris Cité.](/img/fete_science.jpg){width=90%}
+::::
+:::: {.g-col-6}
+
+::: {.content-visible when-profile=french}
+
+
+**2022 & 2023**
+
+Présentation «&nbsp;La grammaire&nbsp;» pour la Fête de la Science à l’Université Paris Cité, avec Anne Abeillé
+et Suzanne Lesage.
+:::
+
+::: {.content-visible when-profile=english}
+**2022 & 2023**
+
+Outreach conference «&nbsp;La grammaire&nbsp;» (Grammar) for the Science Festival at Université Paris Cité, with Anne Abeillé
+and Suzanne Lesage.
+:::
+::::
+:::::
+
+
+
+
+

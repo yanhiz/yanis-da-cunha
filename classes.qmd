@@ -1,230 +1,239 @@
 ---
-title: "Cours"
+pagetitle: "Classes"
 body-classes: "classes"
 include-after-body:
-  text: <script type="text/javascript" src="_helpers/accordion.js"></script>
+  text: |
+    <script type="text/javascript" src="_helpers/accordion.js"></script>
+    <script type="text/javascript" src="_helpers/translate.js"></script>
 ---
 
-Mes enseignements portent principalement sur la syntaxe formelle. J'ai à cœur de faire acquérir des connaissances méta-théoriques aux étudiantes et étudiants des cours de syntaxe. J'ai enseigné plusieurs cadres théoriques (Minimalisme, HPSG, LFG), tout comme plusieurs approches de la syntaxe (syntaxe formelle, descriptive, typologique).
+# [Enseignement]{.content-visible when-profile=french}[Teaching]{.content-visible when-profile=english}
 
+
+[Les cours que j'ai enseignés portent principalement sur la syntaxe. J'ai à cœur de faire acquérir des connaissances méta-théoriques aux étudiantes et étudiants de mes cours de syntaxe, en leur fournissant des notions permettant d'évaluer et comparer les différents cadres théoriques. J'ai enseigné la syntaxe à travers plusieurs cadres théoriques (Minimalisme, HPSG, LFG), et plusieurs approches (syntaxe formelle, descriptive, typologique). J'aime également donner des cours de méthodologie, notamment en statistiques et programmation.]{.content-visible when-profile=french}
+
+
+[Syntax is the main topic of the classes I taught. My main goal to make students acquire meta-theoretical skills, showing them how to compare and evalutate the available theoretical frameworks. I taught syntax using different theoretical frameworks (Minimalism, HPSG, LFG), and different approaches (formal, descriptive, typological syntax). I also like to teach methodological topics, such as statistics or programming.]{.content-visible when-profile=english}
+
+::::::: {.content-visible when-profile=french}
 ## Cours semestriels
 
-::::: {.details group="class"}
+
+:::::: {.details}
 ### Morphologie et syntaxe du français
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :   
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2026  
 21h  
 CM-TD  
 Licence de français  
 Université de Graz  
-Test
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Le français oral
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :   
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2023  
 14h  
 L1 Lettres modernes  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### New Syntactic Theories
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :   
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2022, 2023  
 28h  
 TD  
 M1/M2 Sciences du langage  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Introduction à la syntaxe
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2022, 2023  
 84h  
 CM & TD  
 M1 Sciences du langage  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Grammaire du français
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2022  
 12h  
 CM-TD  
 L3 Sciences du langage  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Théories syntaxiques
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2022  
 14h  
 CM-TD  
 L3 Sciences du langage  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Introduction à la linguistique
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2021  
 18h  
 TD  
 L1 Lettres modernes  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Syntaxe
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Type :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2021  
 18h  
 TD  
 L3 Sciences du langage  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
-
+::::::
 
 
 
 
 ## Cours intensifs
 
-::::: {.details group="class"}
-### Introduction à syntax
-:::: {.grid}
-::: {.g-col-2}
+:::::: {.details}
+### Introduction to syntax
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Années :  
 Durée :  
 Cours intensif :  
 Public :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 2023, 2024  
 12h  
 Lingfest  
 M1     
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
@@ -236,69 +245,363 @@ Université Paris Cité
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Active/passive alternation in French
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Date :  
 Durée :  
-Cours :  
+Invitation :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 3 décembre 2026  
 1h30  
-Statistical modelling and machine-learning methods for corpus linguistics research  
+Elen Le Foll (*Statistical modelling and machine-learning methods for corpus linguistics research*)  
 Université de Cologne  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Gender biases in language
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Date :  
 Durée :  
-Cours :  
+Invitation :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 25 septembre 2026  
 2h  
-Gender & Language  
+Garbiel Thiberge (*Gender & Language*)   
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
 
 
-::::: {.details group="class"}
+:::::: {.details}
 ### Hands-on tutorial: Corpus analysis with R
-:::: {.grid}
-::: {.g-col-2}
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
 Date :  
 Durée :  
-Cours :  
+Invitation :  
 Université :  
-Contenu :  
-:::
-::: {.g-col-10}
+<!-- Contenu : -->
+::::
+:::: {.g-col-8 .g-col-md-10}
 18 février 2025   
 2h   
-Experimental syntax  
+Anne Abeillé (*Experimental syntax*)  
 Université Paris Cité  
-{{< lipsum 1 >}}
-:::
+<!-- {{< lipsum 1 >}} -->
 ::::
 :::::
+::::::
+:::::::
 
+::::::: {.content-visible when-profile=english}
+## Semester classes
+
+:::::: {.details}
+### Morphology and syntax of French
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:   
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2026  
+21 hours  
+CM-TD  
+BA French language  
+University of Graz  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+:::::: {.details}
+### Spoken French
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:   
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2023  
+14 hours  
+BA French Literature  
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+:::::: {.details}
+### New Syntactic Theories (en.)
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:   
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2022, 2023  
+28 hours  
+TD  
+MA Language Sciences   
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+:::::: {.details}
+### Introduction to syntax
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2022, 2023  
+84 hours  
+CM & TD  
+MA Language Sciences   
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+:::::: {.details}
+### Grammar of French
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2022  
+12 hours  
+CM-TD  
+BA Language Sciences    
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+
+:::::: {.details}
+### Syntactic theories
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2022  
+14 hours  
+CM-TD  
+BA Language Sciences  
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+
+
+:::::: {.details}
+### Introduction to linguistics
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2021  
+18 hours  
+TD  
+BA French literature   
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+:::::: {.details}
+### Syntax
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Type:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2021  
+18 hours  
+TD  
+BA Language Sciences    
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+
+## Intensive classes
+
+:::::: {.details}
+### Introduction to syntax (en.)
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Year(s):  
+Duration:  
+Intensive course:  
+Audience:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+2023, 2024  
+12 hours  
+Lingfest  
+MA    
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+
+
+## Guest classes
+
+
+
+
+
+:::::: {.details}
+### Active/passive alternation in French (en.)
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Date:  
+Duration:  
+Invitation:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+December 3, 2026  
+1h30  
+Elen Le Foll (*Statistical modelling and machine-learning methods for corpus linguistics research*)  
+University of Cologne  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+
+
+:::::: {.details}
+### Gender biases in language (en.)
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Date:  
+Duration:  
+Course:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+September 25, 2026  
+2 hours  
+Gabriel Thiberge (*Gender & Language*)  
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+
+
+:::::: {.details}
+### Hands-on tutorial: Corpus analysis with R (en.)
+::::: {.grid}
+:::: {.g-col-4 .g-col-md-2}
+Date:  
+Duration:  
+Invitation:  
+University:  
+<!-- Content: -->
+::::
+:::: {.g-col-8 .g-col-md-10}
+February 18, 2025   
+2 hours   
+Anne Abeillé (*Experimental syntax*)  
+Université Paris Cité  
+<!-- {{< lipsum 1 >}} -->
+::::
+:::::
+::::::
+:::::::
 
 

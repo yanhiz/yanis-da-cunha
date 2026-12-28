@@ -1,6 +1,6 @@
-var buttons = document.getElementsByClassName("nav-link");
+var toggle = document.querySelector(".ms-auto .nav-item");
 
-var toggle = buttons.item(buttons.length - 1)
+console.log(toggle);
 
 toggle.classList.add("btn");
 toggle.classList.add("btn-language");
