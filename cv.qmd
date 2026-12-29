@@ -1,7 +1,7 @@
 ---
-pagetitle: "CV"
 body-classes: "cv"
 ---
+
 
 ```{r}
 source('_helpers/functions.R')

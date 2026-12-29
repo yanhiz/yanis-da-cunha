@@ -1,5 +1,4 @@
 ---
-pagetitle: "Classes"
 body-classes: "classes"
 include-after-body:
   text: |

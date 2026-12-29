@@ -132,12 +132,27 @@ figcaption {
   text-align: center;
 }
 
-.navbar-nav {
+.navbar-nav * {
   font-weight: 600;
 }
 
-.btn-language {
+.navbar-logo {
+  display: none;
+}
+
+.menu-text  {
+  font-family: 1.1em;
+  padding: .5em !important;
   color: $brand-white;
+}
+
+
+.me-auto .nav-item:hover{
+  border-radius: 1em 0em !important;
+  background: $brand-white;
+  .menu-text {
+    color: $brand-blue;
+  }
 }
 
 

@@ -7,9 +7,9 @@ profile:
   default: french
   group: [french, english]
 
-
 format:
   html:
+    pagetitle: "Yanis da Cunha"
     embed-resources: true
     lightbox: true
     link-external-newwindow: true

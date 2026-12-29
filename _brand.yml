@@ -16,9 +16,13 @@ typography:
       source: google
     - family: Geist Mono
       source: google
-
   headings:
     color: blue
     weight: 600
   link:
     color: red
+    
+logo:
+  images:
+    icon: img/logo.png
+  small: icon

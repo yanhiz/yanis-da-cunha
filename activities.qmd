@@ -1,5 +1,4 @@
 ---
-pagetitle: "Activities"
 body-classes: "activities"
 ---
 ```{r}
@@ -15,7 +14,7 @@ source('_helpers/functions.R')
 Août 2025
 ::::
 :::: {.g-col-12 .g-col-md-10}
-Co-organisateur du `r link("**workshop Empirical Studies on Syntactic Alternations**","https://societaslinguistica.eu/sle2025/list-of-workshops/")`, avec Juliette Thuilier et Pegah Faghiri. Conférence SLE, Bordeaux.
+Co-organisateur du `r link("workshop Empirical Studies on Syntactic Alternations","https://societaslinguistica.eu/sle2025/list-of-workshops/")`, avec Juliette Thuilier et Pegah Faghiri. Conférence SLE, Bordeaux.
 ::::
 :::::
 
